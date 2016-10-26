@@ -1,3 +1,5 @@
+It is used to get simplified answer data (basic answer info and score history)
+
 # Request
 ## Sample
 /api/raw_answers/10/1
