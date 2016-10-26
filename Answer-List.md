@@ -36,10 +36,10 @@ Note if the number of answers in the response is less than `items-number-in-port
       "researcher_score_history_order2": 1,
       "researcher_score_history_score_letter2": "a",
       "researcher_score_history_justification2": "<p>NA</p>",
-      "researcher_score_history_date3": "2016-10-06T09:35:14.880Z",
-      "researcher_score_history_order3": 1,
-      "researcher_score_history_score_letter3": "a",
-      "researcher_score_history_justification3": "<p>NA</p>"
+      "reviewer_score_history_date1": "2016-10-06T09:35:14.880Z",
+      "reviewer_score_history_order1": 1,
+      "reviewer_score_history_score_letter1": "a",
+      "reviewer_score_history_justification1": "<p>NA</p>"
     }
   ],
   "header": [
@@ -63,10 +63,18 @@ Note if the number of answers in the response is less than `items-number-in-port
     "researcher_score_history_order2",
     "researcher_score_history_score_letter2",
     "researcher_score_history_justification2",
-    "researcher_score_history_date3",
-    "researcher_score_history_order3",
-    "researcher_score_history_score_letter3",
-    "researcher_score_history_justification3"
+    "reviewer_score_history_date1",
+    "reviewer_score_history_order1",
+    "reviewer_score_history_score_letter1",
+    "reviewer_score_history_justification1"
   ]
 }
 ```
+
+## Format
+
+* `data` is an array of answers
+* `header` is an array of the column names. It is used to generate CSV files.
+
+### Answer Item
+
