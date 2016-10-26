@@ -78,3 +78,22 @@ Note if the number of answers in the response is less than `items-number-in-port
 
 ### Answer Item
 
+For the items
+
+* `researcher_score_history_dateN`
+* `researcher_score_history_orderN`
+* `researcher_score_history_score_letterN`
+* `researcher_score_history_justificationN`
+
+and
+
+* `reviewer_score_history_dateN`
+* `reviewer_score_history_orderN`
+* `reviewer_score_history_score_letterN`
+* `reviewer_score_history_justificationN`
+
+the `N` can be arbitrary (starts from 1) depending on the answer data.
+
+If no researcher score or reviewer score is provided the corresponding fields will be skipped.
+
+If no justification provided with the score the corresponding `justification` field will be skipped.
