@@ -1,1 +1,3 @@
-Welcome to the rgi-assessment-tool wiki!
+# Contents
+
+[API Endpoints](https://github.com/NRGI/rgi-assessment-tool/wiki/API-Endpoints)
