@@ -1,4 +1,6 @@
 # Request
+## Sample
+/api/raw_answers/10/1
 ## Format
 `/api/raw_answers/:items-number-in-portion/:portion-index`
 
@@ -6,5 +8,65 @@
 * `portion-index` is the index of the requested portion (starts from 1)
 
 Note if the number of answers in the response is less than `items-number-in-portion` there no more answers available.
+
+# Response
 ## Sample
-/api/raw_answers/10/1
+
+```
+{
+  "data": [
+    {
+      "answer_ID": "KG-2017-MI-005",
+      "question_order": 5,
+      "question_text": "Has this country published an EITI report?",
+      "status": "assigned",
+      "researcher_justification": "<p>NA</p>",
+      "researcher_score_letter": "a",
+      "reviewer_justification": "",
+      "reviewer_score_letter": "",
+      "final_score_letter": "",
+      "external_answer_letter": "",
+      "external_justification": "",
+      "external_comment": "",
+      "researcher_score_history_date1": "2016-10-06T09:23:59.698Z",
+      "researcher_score_history_order1": 1,
+      "researcher_score_history_score_letter1": "a",
+      "researcher_score_history_justification1": "<p>NA</p>",
+      "researcher_score_history_date2": "2016-10-06T09:31:28.347Z",
+      "researcher_score_history_order2": 1,
+      "researcher_score_history_score_letter2": "a",
+      "researcher_score_history_justification2": "<p>NA</p>",
+      "researcher_score_history_date3": "2016-10-06T09:35:14.880Z",
+      "researcher_score_history_order3": 1,
+      "researcher_score_history_score_letter3": "a",
+      "researcher_score_history_justification3": "<p>NA</p>"
+    }
+  ],
+  "header": [
+    "answer_ID",
+    "question_order",
+    "question_text",
+    "status",
+    "researcher_score_justification",
+    "researcher_score_letter",
+    "reviewer_score_justification",
+    "reviewer_score_letter",
+    "final_score_letter",
+    "external_answer_letter",
+    "external_justification",
+    "external_comment",
+    "researcher_score_history_date1",
+    "researcher_score_history_order1",
+    "researcher_score_history_score_letter1",
+    "researcher_score_history_justification1",
+    "researcher_score_history_date2",
+    "researcher_score_history_order2",
+    "researcher_score_history_score_letter2",
+    "researcher_score_history_justification2",
+    "researcher_score_history_date3",
+    "researcher_score_history_order3",
+    "researcher_score_history_score_letter3",
+    "researcher_score_history_justification3"
+  ]
+}
+```
