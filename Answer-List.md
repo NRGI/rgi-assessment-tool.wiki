@@ -2,12 +2,13 @@ It is used to get simplified answer data (basic answer info and score history)
 
 # Request
 ## Sample
-/api/raw_answers/10/1
+/api/raw_answers/10/1/KG
 ## Format
-`/api/raw_answers/:items-number-in-portion/:portion-index`
+`/api/raw_answers/:items-number-in-portion/:portion-index/:country`
 
 * `items-number-in-portion` is the maximal number of answers in the response
 * `portion-index` is the index of the requested portion (starts from 1)
+* `:country` is ISO2 country code to get answers for assessments filtered by the country
 
 Note if the number of answers in the response is less than `items-number-in-portion` there no more answers available.
 
