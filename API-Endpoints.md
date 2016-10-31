@@ -1,4 +1,8 @@
 # API Endpoints
 
+## Export Data
 1. [Answer List](https://github.com/NRGI/rgi-assessment-tool/wiki/Answer-List)
 1. [Question List](https://github.com/NRGI/rgi-assessment-tool/wiki/Question-List)
+
+## General Public Data
+1. [Precept List](https://github.com/NRGI/rgi-assessment-tool/wiki/Precept-List)
