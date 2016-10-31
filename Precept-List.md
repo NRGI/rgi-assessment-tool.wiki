@@ -1,4 +1,4 @@
-It is used to get precept list. The precept data are used for answers and questions
+It is used to get precept list. The precept data are used for questions
 
 # Request
 /api/public/precepts
