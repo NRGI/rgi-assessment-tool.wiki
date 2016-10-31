@@ -6,3 +6,4 @@
 
 ## General Public Data
 1. [Precept List](https://github.com/NRGI/rgi-assessment-tool/wiki/Precept-List)
+1. [Document List](https://github.com/NRGI/rgi-assessment-tool/wiki/Document-List)
