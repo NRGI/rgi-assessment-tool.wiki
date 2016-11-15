@@ -1,5 +1,3 @@
-# API Endpoints
-
 ## Export Data
 1. [Exported Answers Data](https://github.com/NRGI/rgi-assessment-tool/wiki/Exported-Answers-Data)
 1. [Question List](https://github.com/NRGI/rgi-assessment-tool/wiki/Question-List)
