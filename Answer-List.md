@@ -192,7 +192,7 @@ It is used to get list of answers by provided assessment id
 
 ### Linked Question
 
-* `precept` is value of the linked precept (see [Precept List](https://github.com/NRGI/rgi-assessment-tool/wiki/Precept-List) for more info)
+* `question_ID` includes linked question data like title, choice list and etc.
 
 ### Reference Item
 
