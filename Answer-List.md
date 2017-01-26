@@ -71,12 +71,7 @@ It is used to get list of answers by provided assessment id
         "citation_type": "interview",
         "interviewee_ID": "5800c8d3412f40b62190debd",
         "comment": "<p>NA</p>",
-        "author": {
-          "_id": "57f5f4fdd513e7d214aef677",
-          "firstName": "Anna",
-          "lastName": "Hasermann",
-          "role": "researcher"
-        },
+        "author": "57f5f4fdd513e7d214aef677",
         "_id": "5800c8e3412f40b62190dec0",
         "document_ID": null,
         "hidden": false,
